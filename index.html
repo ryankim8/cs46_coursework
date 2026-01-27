@@ -1,19 +1,95 @@
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-MLDMPY4M9C"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+<html>
+<head>
+    <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-MLDMPY4M9C"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
 
-  gtag('config', 'G-MLDMPY4M9C');
-</script>
+    gtag('config', 'G-MLDMPY4M9C');
+  </script>
+    <!-- Facebook Like button-->
+     <title>Ryan's Website</title> 
+    <!-- You can use open graph tags to customize link previews.
+    Learn more: https://developers.facebook.com/docs/sharing/webmasters -->
+  <meta property="og:url"           content="https://ryankim8.github.io/" />
+  <meta property="og:type"          content="website" />
+  <meta property="og:title"         content="Your Website Title" />
+  <meta property="og:description"   content="Example Web" />
+  <meta property="og:image"         content="https://www.your-domain.com/path/image.jpg" />
 
+  <!--Style attributes for zoo list-->
+<style>
+  ul.menu {
+    list-style-type: none;
+    margin: auto;
+    padding: auto;
+  }
+  li.menu {
+    background-color: tomato;
+    float: left;
+    margin: 0;
+    padding: 10;
+
+  }
+  li#selected {
+    background-color: wheat;
+  }
+  div {
+    display: block;
+  }
+
+</style>
+</head>
+
+<body>
+<b>hi</b>
 <div id="fb-root"></div>
-<script async defer crossorigin="anonymous" src="https://connect.facebook.net/en_US/sdk.js#xfbml=1&version=v24.0&appId=APP_ID">
+<script async defer crossorigin="anonymous" 
+  src="https://connect.facebook.net/en_US/sdk.js#xfbml=1&version=v24.0">
 </script>
+<div class="fb-like" 
+  data-href="https://ryankim8.github.io/" 
+  data-width="" 
+  data-layout="button_count" 
+  data-action="like" 
+  data-size="small" 
+  data-share="true">
+</div>
+<p></p>
 
-<b>test</b>
-<p></p>
-<div class="fb-like" data-href="https://ryankim8.github.io/" data-width="" data-layout="" data-action="" data-size="" data-share="false"></div>
-<p></p>
-<a href="https://ryankim8.github.io/">ryankim8 work</a> by <a href="https://github.com/ryankim8/ryankim8.github.io">ryankim</a> is marked <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a><img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/zero.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;">
+<!-- GOAL: Create a navigation menu bar-->
+<div>
+  <h1 style = "color: red;">My Zoo Webpage</h1>
+  <ul class = "menu">
+      <li class = "menu">Elephant</li>
+      <li class = "menu">Giraffe</li>
+      <li class = "menu" id="selected">Tiger</li>
+      <li class = "menu">Lion</li>
+  </ul>
+</div>
+
+<div>
+  <h2>Names of Tiger</h2>
+  <ul>
+    <li><a href="marty.html">Marty</a></li>
+    <li>Steve</li>
+    <li>George</li>
+  </ul>
+</div>
+
+
+
+<div>
+  <a href="https://ryankim8.github.io/">ryankim8 work</a> by 
+  <a href="https://github.com/ryankim8/ryankim8.github.io">ryankim</a> is marked 
+  <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>
+  <img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" 
+  alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;">
+  <img src="https://mirrors.creativecommons.org/presskit/icons/zero.svg" 
+  alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;">
+</div>
+  
+</body>
+</html>
