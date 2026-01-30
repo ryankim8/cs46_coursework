@@ -9,79 +9,62 @@
 
     gtag('config', 'G-MLDMPY4M9C');
   </script>
-    <!-- Facebook Like button-->
-     <title>Ryan's Website</title> 
-    <!-- You can use open graph tags to customize link previews.
-    Learn more: https://developers.facebook.com/docs/sharing/webmasters -->
-  <meta property="og:url"           content="https://ryankim8.github.io/" />
-  <meta property="og:type"          content="website" />
-  <meta property="og:title"         content="Your Website Title" />
-  <meta property="og:description"   content="Example Web" />
-  <meta property="og:image"         content="https://www.your-domain.com/path/image.jpg" />
-
-  <!--Style attributes for zoo list-->
-<style>
-  ul.menu {
-    list-style-type: none;
-    margin: auto;
-    padding: auto;
-  }
-  li.menu {
-    background-color: tomato;
-    float: left;
-    margin: 0;
-    padding: 10;
-
-  }
-  li#selected {
-    background-color: wheat;
-  }
-  div {
-    display: block;
-  }
-
-</style>
+  <meta name="description" content="Ryan's Zoo animals. Elephants, Giraffes, Turtles, and Lions!">
+  <link rel="stylesheet" href="styles.css">
+  
 </head>
 
 <body>
-<b>hi</b>
-<div id="fb-root"></div>
-<script async defer crossorigin="anonymous" 
-  src="https://connect.facebook.net/en_US/sdk.js#xfbml=1&version=v24.0">
-</script>
-<div class="fb-like" 
-  data-href="https://ryankim8.github.io/" 
-  data-width="" 
-  data-layout="button_count" 
-  data-action="like"  
-  data-size="small" 
-  data-share="true">
-</div>
-<p></p>
-
+<title>Ryan's Zoo</title>
 <!-- GOAL: Create a navigation menu bar-->
 <div>
   <h1 style = "color: red;">My Zoo Webpage</h1>
   <ul class = "menu">
-      <li class = "menu">Elephant</li>
-      <li class = "menu">Giraffe</li>
-      <li class = "menu" id="selected">Tiger</li>
-      <li class = "menu">Lion</li>
+      <a href="animals/elephant.html"><li class = "menu">Elephant</li></a>
+      <a href="animals/giraffe.html"><li class = "menu">Giraffe</li></a>
+      <a href="animals/turtle.html"><li class = "menu">Turtle</li></a>
+      <a href="animals/lion.html"><li class = "menu">Lion</li></a>
   </ul>
 </div>
 
 <div>
-  <h2>Names of Tiger</h2>
-  <ul>
-    <li><a href="marty.html">Marty</a></li>
-    <li>Steve</li>
-    <li>George</li>
-  </ul>
+  <h2>Animals in My Zoo</h2>
+  <table>
+    <tr>
+      <th>Elephant</th>
+      <th>Giraffe</th>
+      <th>Turtle</th>
+      <th>Lion</th>
+    </tr>
+    <tr>
+      <td>Gary</td>
+      <td>Melman</td>
+      <td>Leonardo</td>
+      <td>Simba</td>
+    </tr>
+    <tr>
+      <td>George</td>
+      <td>Mike</td>
+      <td>Michelangelo</td>  
+      <td>Mufasa</td>
+    </tr>
+    <tr>
+      <td>Guy</td>
+      <td>Raymond</td>
+      <td>Donatello</td>  
+      <td>Aslan</td>
+    </tr>
+  </table>
+</div>
+
+<div>
+  <h2><a href="https://github.com/mikeizbicki/cmc-csci040" target="_blank">Follow my Prof (Mike Izbicki)</a></h2>
+  <h2><a href="https://izbicki.me/" target="_blank">Learn more about Mike</a></h2>
+
 </div>
 
 
-
-<div>
+<div id = "footer">
   <a href="https://ryankim8.github.io/">ryankim8 work</a> by 
   <a href="https://github.com/ryankim8/ryankim8.github.io">ryankim</a> is marked 
   <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>
