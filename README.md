@@ -45,70 +45,70 @@ $ playwright install
 ## How to run
 Run the scraper with a search term:
 
-```bash
-python ebay-dl.py hammer
+```
+$ python ebay-dl.py hammer
 ```
 
 Run the scraper with a search term that contains spaces:
 
-```bash
-python ebay-dl.py "light bulb"
+```
+$ python ebay-dl.py "light bulb"
 ```
 
 Choose how many pages to scrape:
 
-```bash
-python ebay-dl.py "light bulb" --num_pages 10
+```
+$ python ebay-dl.py "light bulb" --num_pages 10
 ```
 
 Save the output as CSV instead of JSON (Default save as JSON):
 
-```bash
-python ebay-dl.py "light bulb" --csv
+```
+$ python ebay-dl.py "light bulb" --csv
 ```
 
 ## Example commands used for this project
 
 These are 3 example commands that generate the required JSON output files:
 
-```bash
-python ebay-dl.py hammer
-python ebay-dl.py xbox
-python ebay-dl.py "light bulb"
+```
+$ python ebay-dl.py hammer
+$ python ebay-dl.py xbox
+$ python ebay-dl.py "light bulb"
 ```
 
 These are 3 example commands that generate CSV output files:
 
-```bash
-python ebay-dl.py hammer --csv
-python ebay-dl.py xbox --csv
-python ebay-dl.py "light bulb" --csv
+```
+$ python ebay-dl.py hammer --csv
+$ python ebay-dl.py xbox --csv
+$ python ebay-dl.py "light bulb" --csv
 ```
 
 ## Output files
 
 If you run:
 
-```bash
-python ebay-dl.py hammer
+```
+$ python ebay-dl.py hammer
 ```
 
 the script will create:
 
-```text
-hammer.json
+```
+$ hammer.json
 ```
 
 If you run:
 
-```bash
-python ebay-dl.py hammer --csv
+```
+$ python ebay-dl.py hammer --csv
 ```
 
 the script will create:
 
-```text
-hammer.csv
+```
+$ hammer.csv
 ```
 
 If the file already exists, it will be overwritten with the new results.
