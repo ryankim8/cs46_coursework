@@ -14,16 +14,24 @@ templates = Jinja2Templates(directory="templates")
 # corresponds to the route/page you are connecting to
 @app.get("/", response_class=HTMLResponse)
 async def index(request: Request):
+    is_logged_in = False
     return templates.TemplateResponse(
         request = request,
         name = "index.html",
+        context = {
+            "is_logged_in": is_logged_in
+        }
     )
 
 @app.get("/login", response_class=HTMLResponse)
 async def login(request: Request):
+    is_logged_in = True
     return templates.TemplateResponse(
         request = request,
         name = "login.html",
+        context = {
+            "is_logged_in": is_logged_in
+        }
     )
 
 if __name__ == "__main__":
