@@ -443,7 +443,7 @@ You must:
 1. Modify the code block below so that it contains the output of the command below
     ```
     $ qwen 'what is .bashrc?'
-    <add_your_programs_response_here>
+    `.bashrc` is a configuration file for the Bash shell that stores user-specific settings, such as aliases, environment variables, and functions. It is automatically executed each time you open a new interactive, non-login terminal session.
     ```
 
 1. Push your changes to github.
