@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>Home Page</h2>
+
+<img src="{{ url_for('static', path='banner.jpg') }}" alt="Twitter Clone Banner">
+
+{% for message in messages %}
+    <p>{{ message.text }}</p>
+    <p>{{ message.timestamp }} - {{ message.username }}, age {{ message.age }}</p>
+    <hr>
+{% endfor %}
+{% endblock %}
