@@ -1,0 +1,46 @@
+from tools.safety import is_path_safe
+
+
+def cat(path):
+    # Reads and returns content of file
+
+    """
+    >>> # Normal Read
+    >>> cat('testCases/testV1.txt')
+    'This is a doctest for the cat tool'
+
+    >>> # File Not Found
+    >>> cat('nonexistentFile.txt')
+    'Error: file not found'
+
+    >>> # Unsafe Path
+    >>> cat('/unsafe/veryUnsafe.txt')
+    'Access denied: unsafe path'
+
+    >>> # Unsafe Path with Traversal
+    >>> cat('../superDuperUnsafe.txt')
+    'Access denied: unsafe path'
+
+    >>> # UTF-16 File
+    >>> import os
+    >>> with open('testCases/_tmp.bin', 'wb') as f:
+    ...     _ = f.write(bytes([0x80, 0x81]))
+    >>> cat('testCases/_tmp.bin')
+    'Error: could not decode file'
+    >>> os.unlink('testCases/_tmp.bin')
+
+
+    """
+    if not is_path_safe(path):
+        return 'Access denied: unsafe path'
+    try:
+        with open(path, 'r', encoding='utf-8') as f:
+            return f.read()
+    except FileNotFoundError:
+        return 'Error: file not found'
+    except UnicodeDecodeError:
+        try:
+            with open(path, 'r', encoding='utf-16') as f:
+                return f.read()
+        except Exception:
+            return 'Error: could not decode file'
