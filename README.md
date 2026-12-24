@@ -2,7 +2,7 @@
 
 [![tests](https://github.com/ryankim8/risk_hw/actions/workflows/tests.yml/badge.svg)](https://github.com/ryankim8/risk_hw/actions/workflows/tests.yml)
 
-Graph algorithms for analyzing the board game Risk. Each territory is a vertex, and two territories share an edge when they are adjacent on the board.
+Graph algorithms for analyzing the board game Risk. Each territory is a vertex, and two territories share an edge when they are adjacent on the board. (CS46 Hw)
 
 ## Functions
 
